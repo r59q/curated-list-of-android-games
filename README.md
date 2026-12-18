@@ -11,6 +11,9 @@ Make a PR if you want to add your own to the list or feel free to mail me at mai
 - Gamestart Pixel Battle - A pixel-art level-based 2d platformer with bosses and multiple characters 
 - Caves - Turn-based dungeon rogue-like with a great artstyle. It has no popup ads, but a banner ad while in your inventory. By no means a deal-breaker 
 - Mindustry - Sandbox wave-based tower defence game with resource gathering mechanics and tech tree progression
+- [Nexowave](https://play.google.com/store/apps/details?id=com.nexoraphone.nexowave) - Tower defence where placing towers also changes the route enemies follow. Optional rewarded ads, no in-app purchases.
+- [Too Late](https://play.google.com/store/apps/details?id=com.nexoraphone.toolate) - Time minecart jumps across broken rails. Optional ads offer a continue or extra coins.
+- [Flappy Phone](https://play.google.com/store/apps/details?id=com.nexoraphone.flappyphone) - Fly between antennas or manage fuel on a running course. Optional ads for retries and coins, no in-app purchases.
 ## Paid games
 
 - Dead Cells - A platforming roguelite loved by many. Initially developed for PC, but well-ported to mobile with no compromises.
